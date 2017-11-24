@@ -19,3 +19,4 @@ Welcome to the FreeCAD_drawing_dimensioning wiki!
 
 #Limitations 局限性
 * no parametric updating, if the drawing is updated the dimensions need to be redone
+>不能参数化更新，如果工程图更新，标注需要重做。
